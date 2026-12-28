@@ -5,6 +5,11 @@ public class PrintIndexed {
      */
    public static void printIndexed(String s) {
       // TODO: Fill in this function
+      for (int i = 0; i < s.length(); i++) {
+         String indexed = "" + s.charAt(i) + (s.length() - i - 1);
+         IO.print(indexed);
+      }
+      IO.println();
    }
 
    public static void main(String[] args) {
